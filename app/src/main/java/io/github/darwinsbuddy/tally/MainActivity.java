@@ -2,7 +2,10 @@ package io.github.darwinsbuddy.tally;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.text.InputType;
 import android.view.HapticFeedbackConstants;
@@ -63,6 +66,14 @@ public class MainActivity extends Activity {
             saveAndRefresh();
             list.smoothScrollToPosition(counters.size() - 1);
         }));
+
+        findViewById(R.id.privacy).setOnClickListener(v -> {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.privacy_url))));
+            } catch (ActivityNotFoundException ignored) {
+                // No browser installed: nothing to open.
+            }
+        });
 
         applyInsets();
         load();
