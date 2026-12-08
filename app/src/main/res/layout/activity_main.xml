@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout android:id="@+id/header"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/primary_dark" android:orientation="vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="16dp" android:paddingBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/app_name" android:textColor="#FFFFFF" android:textSize="24sp"
+                android:textStyle="bold" />
+            <TextView android:id="@+id/total"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#CCFFFFFF" android:textSize="14sp" />
+        </LinearLayout>
+        <ListView android:id="@+id/list"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:divider="@null" android:listSelector="@android:color/transparent" android:dividerHeight="0dp" android:clipToPadding="false"
+            android:paddingTop="8dp" android:paddingBottom="96dp" />
+        <TextView android:id="@+id/empty"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:gravity="center" android:text="@string/empty" android:textColor="@color/text_muted"
+            android:textSize="16sp" android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/add"
+        android:layout_width="64dp" android:layout_height="64dp"
+        android:layout_gravity="bottom|end" android:layout_margin="24dp"
+        android:background="@drawable/fab_bg" android:contentDescription="@string/add_counter"
+        android:elevation="6dp" android:gravity="center" android:text="+"
+        android:textColor="#1C1C1C" android:textSize="32sp" />
+</FrameLayout>

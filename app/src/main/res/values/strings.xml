@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Tally</string>
+    <string name="add_counter">Add counter</string>
+    <string name="name_hint">Counter name</string>
+    <string name="default_name">Counter</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="rename">Rename</string>
+    <string name="reset">Reset to 0</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_reset">Reset \"%1$s\" to 0?</string>
+    <string name="confirm_delete">Delete \"%1$s\"?</string>
+    <string name="empty">No counters. Tap + to add one.</string>
+    <string name="total">Total: %1$d</string>
+    <string name="increment">Add one to %1$s</string>
+    <string name="decrement">Subtract one from %1$s</string>
+</resources>
